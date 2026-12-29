@@ -1,6 +1,6 @@
 # Lorenz63 🌀
 
-## 📌 Overview
+## 📝 Description
 
 The Lorenz system is a simplified model for atmospheric convection introduced by Edward Lorenz in 1963. It consists of three ODEs:
 
@@ -10,6 +10,25 @@ $$\frac{dz}{dt} = xy − \beta z$$
 
 
 This project explores numerical solutions and the chaotic behavior of the Lorenz attractor.
+
+## ⚙️ Installation
+
+1. Clone the repository
+   ```bash
+   git clone https://github.com/lucasamtaylor01/Lorenz63.git
+   cd Lorenz63
+   ```
+2. Install the dependencies
+
+   **Linux/macOS:**
+   ```bash
+   python3 -m venv .venv && source .venv/bin/activate && pip install numpy scipy matplotlib plotly pandas tabulate scikit-learn jupyter
+   ```
+   **Windows (PowerShell)**
+   ```powershell
+   python -m venv .venv; .\.venv\Scripts\Activate.ps1; pip install numpy scipy matplotlib plotly pandas tabulate scikit-learn jupyter
+   ```
+3. Open the notebooks in `02_src/` (`Lorenz.ipynb`, `Lorenzvar.ipynb`)
 
 ## 🚀 Features
 
